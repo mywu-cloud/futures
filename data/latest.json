@@ -1,27 +1,27 @@
 {
- "updated_at": "2026-11-30 20:45",
+ "updated_at": "2026-12-01 20:44",
  "status": {
   "taifex": "ok"
  },
  "unit": "損益單位：萬元",
  "latest": {
-  "date": "2026/11/30",
-  "close": 41282,
+  "date": "2026/12/01",
+  "close": 41542,
   "contract": "202612",
-  "net_oi": -109983,
-  "net_oi_change": -2480,
+  "net_oi": -110584,
+  "net_oi_change": -601,
   "settlement_day": false,
   "reset": {
-   "cost": 40003.89,
-   "unrealized": -2811404.24,
+   "cost": 40012.25,
+   "unrealized": -3383315.84,
    "realized": 123506.22,
-   "total": -2687898.02
+   "total": -3259809.62
   },
   "continuous": {
-   "cost": 43991.47,
-   "unrealized": 5959922.15,
+   "cost": 43965.18,
+   "unrealized": 5359309.18,
    "realized": -8854910.31,
-   "total": -2894988.16
+   "total": -3495601.13
   }
  },
  "history": {
@@ -33,13 +33,6 @@
    "net_oi"
   ],
   "rows": [
-   [
-    "2026/06/05",
-    45211,
-    41854.84,
-    39601.45,
-    -69146
-   ],
    [
     "2026/06/08",
     43080,
@@ -872,6 +865,13 @@
     40003.89,
     43991.47,
     -109983
+   ],
+   [
+    "2026/12/01",
+    41542,
+    40012.25,
+    43965.18,
+    -110584
    ]
   ]
  },
@@ -880,23 +880,23 @@
    "name": "外資",
    "csv": "data/taifex_calc.csv",
    "latest": {
-    "date": "2026/11/30",
-    "close": 41282,
+    "date": "2026/12/01",
+    "close": 41542,
     "contract": "202612",
-    "net_oi": -109983,
-    "net_oi_change": -2480,
+    "net_oi": -110584,
+    "net_oi_change": -601,
     "settlement_day": false,
     "reset": {
-     "cost": 40003.89,
-     "unrealized": -2811404.24,
+     "cost": 40012.25,
+     "unrealized": -3383315.84,
      "realized": 123506.22,
-     "total": -2687898.02
+     "total": -3259809.62
     },
     "continuous": {
-     "cost": 43991.47,
-     "unrealized": 5959922.15,
+     "cost": 43965.18,
+     "unrealized": 5359309.18,
      "realized": -8854910.31,
-     "total": -2894988.16
+     "total": -3495601.13
     }
    }
   },
@@ -904,23 +904,23 @@
    "name": "投信",
    "csv": "data/taifex_calc_trust.csv",
    "latest": {
-    "date": "2026/11/30",
-    "close": 41282,
+    "date": "2026/12/01",
+    "close": 41542,
     "contract": "202612",
-    "net_oi": 106160,
-    "net_oi_change": 1805,
+    "net_oi": 106311,
+    "net_oi_change": 151,
     "settlement_day": false,
     "reset": {
-     "cost": 39957.88,
-     "unrealized": 2811378.96,
+     "cost": 39960.13,
+     "unrealized": 3363410.96,
      "realized": -427694.38,
-     "total": 2383684.58
+     "total": 2935716.58
     },
     "continuous": {
-     "cost": 41606.22,
-     "unrealized": -688386.12,
+     "cost": 41605.79,
+     "unrealized": -135635.58,
      "realized": 7448392.53,
-     "total": 6760006.42
+     "total": 7312756.96
     }
    }
   },
@@ -928,23 +928,23 @@
    "name": "自營商",
    "csv": "data/taifex_calc_dealer.csv",
    "latest": {
-    "date": "2026/11/30",
-    "close": 41282,
+    "date": "2026/12/01",
+    "close": 41542,
     "contract": "202612",
-    "net_oi": -3947,
-    "net_oi_change": -381,
+    "net_oi": -3889,
+    "net_oi_change": 58,
     "settlement_day": false,
     "reset": {
      "cost": 39497.62,
-     "unrealized": -140858.76,
-     "realized": 63.16,
-     "total": -140795.6
+     "unrealized": -159011.68,
+     "realized": -2308.32,
+     "total": -161320.0
     },
     "continuous": {
      "cost": 39257.2,
-     "unrealized": -159837.76,
-     "realized": -160100.26,
-     "total": -319938.02
+     "unrealized": -177711.79,
+     "realized": -157164.15,
+     "total": -334875.94
     }
    }
   }
